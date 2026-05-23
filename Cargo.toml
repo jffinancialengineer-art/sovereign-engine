@@ -1,0 +1,27 @@
+# ================= HEADER DISCLOSURE =================
+# File: Cargo.toml
+# Purpose: Sovereign Engine manifest
+# Functions: Define package, binary target
+# =====================================================
+
+[package]
+name = "sovereign-engine"
+version = "1.0.0"
+edition = "2021"
+
+# This forces Cargo to build the correct binary from src/main.rs
+[[bin]]
+name = "sovereign-engine"
+path = "src/main.rs"
+
+[dependencies]
+memmap2 = "0.9"
+chrono = "0.4"
+eframe = "0.27"
+egui = "0.27"
+
+
+# ================= FOOTER CLOSURE ====================
+# End of Cargo.toml
+# Forensic integrity marker: MANIFEST COMPLETE
+# =====================================================
